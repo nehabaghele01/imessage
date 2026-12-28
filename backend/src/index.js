@@ -12,7 +12,7 @@ import path from "path";
 //mw for auth 
 import {clerkMiddleware} from "@clerk/express";
 
-
+import clerkWebhook from "./webhooks/clerk.webhook.js";
 import User from "./models/user.model.js";
 import { connectDB } from "./lib/db.js";
 
@@ -22,6 +22,9 @@ const PORT = process.env.PORT;
 const FRONTEND_URL= process.env.FRONTEND_URL; 
 
 const publicDir = path.join(process.cwd(), "public"); 
+
+// it's important that we don't parse the webhook event data, it should be in the raw format
+app.use("/api/webhooks/clerk", express.raw({ type: "application/json" }), clerkWebhook);
 
 //some more mw 
 app.use(express.json());//parse incoming data and put it into req.body
