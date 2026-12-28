@@ -45,4 +45,7 @@ if (fs.existsSync(publicDir)) {
 app.listen(PORT, () => {
     connectDB();
     console.log("Server is up and listening on PORT :", PORT);
+
+    if(process.env.NODE_ENV === "production") 
+        job.start(); //start the cron job only in production
 });
