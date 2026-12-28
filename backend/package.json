@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "rm -rf dist && cp -R src dist",  
+    "build": "shx rm -rf dist && shx cp -R src dist",
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node src/index.js",
     "dev": "nodemon src/index.js"
@@ -21,6 +21,7 @@
     "mongoose": "^9.13.6"
   },
   "devDependencies": {
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.1.14",
+    "shx": "^0.4.0"
   }
 }
