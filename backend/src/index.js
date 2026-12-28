@@ -4,6 +4,7 @@ dns.setServers(["8.8.8.8", "8.8.4.4"]);
 import express from "express";
 import cors from "cors";
 import "dotenv/config";
+import job from "./jobs/cron.js";
 
 import fs from "fs"; 
 import path from "path";
@@ -46,6 +47,5 @@ app.listen(PORT, () => {
     connectDB();
     console.log("Server is up and listening on PORT :", PORT);
 
-    if(process.env.NODE_ENV === "production") 
-        job.start(); //start the cron job only in production
+    if(process.env.NODE_ENV === "production")  job.start(); //start the cron job only in production
 });
