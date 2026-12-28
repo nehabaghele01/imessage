@@ -4,7 +4,7 @@ dns.setServers(["8.8.8.8", "8.8.4.4"]);
 import express from "express";
 import cors from "cors";
 import "dotenv/config";
-import job from "./jobs/cron.js";
+import job from "./lib/cron.js";
 
 import fs from "fs"; 
 import path from "path";
