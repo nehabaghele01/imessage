@@ -76,7 +76,7 @@ const seedUsers = [
     "seed_srajan_kewat",
     "Srajan Kewat", 
     "srajan.kewat@example.com",
-    "https://i.pravatar.cc/150?img=18759",
+    "https://i.pravatar.cc/150?img=17",
   ],
   [
     "seed_rowan_blake",
