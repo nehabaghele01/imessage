@@ -7,7 +7,8 @@
     "build": "shx rm -rf dist && shx cp -R src dist",
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node src/index.js",
-    "dev": "nodemon src/index.js"
+    "dev": "nodemon src/index.js",
+    "db:seed": "node src/seeds/user.seed.js"
   },
   "keywords": [],
   "author": "",
